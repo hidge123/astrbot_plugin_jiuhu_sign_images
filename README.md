@@ -1,0 +1,1 @@
+# astrbot_plugin_jiuhu_sign_images
